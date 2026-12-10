@@ -90,7 +90,9 @@ description: |
         </ul>
 
         <div class="mt-8">
+          {% unless site.phase == "archived" %}
           <a class="button button-lg" href="{{ site.ticket_link }}">Buy Tickets!</a>
+          {% endunless %}
           {% comment %}
           <a class="button" href="/schedule/">Full Schedule</a>
           {% endcomment %}

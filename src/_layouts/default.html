@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <link rel="canonical" href="{{ site.domain }}{{ page.url }}" />
+  {% if noindex %}<meta name="robots" content="noindex, nofollow" />{% endif %}
   <meta name="author" content="DjangoCon US" />
   <meta name="description" content="{% if description %}{{ description }}{% else %}DjangoCon US 2025 is a Python and Django focused web development conference in Chicago, Illinois.{% endif %}" />
 
