@@ -1,4 +1,4 @@
-Sitemap: /sitemap.xml
+Sitemap: https://2025.djangocon.us/sitemap.xml
 
 User-agent: *
 Disallow:
